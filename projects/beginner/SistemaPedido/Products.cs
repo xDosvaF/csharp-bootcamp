@@ -25,5 +25,7 @@ namespace SistemaPedido
             Console.WriteLine("Stock: "+_Stock);
         }
 
+        public decimal GetPrice() => _Price;
+
     }
 }
