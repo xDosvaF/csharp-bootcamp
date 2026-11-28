@@ -10,27 +10,15 @@ namespace SistemaPedido
         }
     }
 
-    public class Product
+    public class Cliente
     {
-        private string? _Brand {get;set;}
-        private string? _Category {get;set;}
-        private decimal _Price {get;set;}
-        private int _Stock {get;set;}
+        private string? _Name {get;set;}
+        private int _Nit {get;set;}
 
-        public Product(string Brand, string Category, decimal Price, int Stock)
+        public Cliente(string Name, int Nit)
         {
-            _Brand = Brand;
-            _Category = Category;
-            _Price = Price;
-            _Stock = Stock;
-        }
-
-        public void ShowProduct()
-        {
-            Console.WriteLine("Marca: "+_Brand);
-            Console.WriteLine("Categoría: "+_Category);
-            Console.WriteLine("Precio: "+_Price);
-            Console.WriteLine("Stock: "+_Stock);
+            _Name = Name;
+            _Nit = Nit;
         }
 
     }
