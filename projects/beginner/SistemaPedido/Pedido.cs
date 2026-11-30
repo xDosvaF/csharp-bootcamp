@@ -4,29 +4,21 @@ namespace SistemaPedido
 {
     public class Pedido
     {
-        private List<Product> _listProduct {get;set;}
+        private List<DetallePedido> _ListDetallePedido {get;set;}
+        private Cliente _IdCliente {get;set;}
         private decimal _Total {get;set;}
-        private readonly DateTime DateNow = DateTime.Today();
+        private readonly DateTime DateNow = DateTime.Today;
+        private bool State {get;set;}
 
-        public void AddProduct(Product product)
+        public void AddProduct(DetallePedido product)
         {
-            _listProduct.Add(product);
-            _Total += product.GetPrice();
+            _ListDetallePedido.Add(product);
             Console.WriteLine("\nSe ha añadido correctamente!\n");   
         }
 
         public void RemoveProduct(string Brand)
         {
-            var remove = _listProduct.Find(p => p.Brand == Brand);
-            if(remove != null)
-            {
-                _listProduct.Remove(remove);
-                _Total -= remove.GetPrice();
-                Console.WriteLine("\nProducto removido completamente \n");
-                return;
-            }
-            Console.WriteLine("No se ha encontrado el producto");
-            return;
+            
         }
     }
 }

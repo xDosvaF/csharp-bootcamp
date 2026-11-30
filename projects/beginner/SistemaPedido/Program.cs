@@ -6,7 +6,11 @@ namespace SistemaPedido
     {
         public static void Main(string[] args)
         {
-            Console.WriteLine("Hola Mundo");
+            
+            while (true)
+            {
+
+            }
         }
     }
 
