@@ -15,8 +15,11 @@ namespace SistemaPedido
         public int GetProductIdRef() => ProductRef.GetProductId();
         public int GetStock() => Stock;
         public Product? GetProductRef() => ProductRef;
+
+        public void UpdateStock(int newStock) => Stock -= newStock;
         public void ShowInventory()
         {
+            Console.WriteLine("\nProduct ID: "+ProductRef.GetProductId());
             ProductRef?.ShowProduct();
             Console.WriteLine("Stock: "+Stock);
         }

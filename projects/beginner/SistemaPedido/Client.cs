@@ -20,6 +20,11 @@ namespace SistemaPedido
             {
                 purchase.ShowPurchaseDetail();
             }
-        }       
+        } 
+
+        public void AddPurchase(Purchase newPurchase)
+        {
+            ListPurchase?.Add(newPurchase);
+        }      
     }
 }

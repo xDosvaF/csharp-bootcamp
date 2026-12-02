@@ -22,10 +22,12 @@ namespace SistemaPedido
             ListPurchaseDatail?.Add(purchaseDetail);
         }
 
+        public bool GetState() => State;
         public void FinishPurchase() => State = false;
 
         public void ShowPurchaseDetail()
         {
+            Total = 0;
             foreach(var purchaseDetail in ListPurchaseDatail)
             {
                 purchaseDetail.ShowProduct();
